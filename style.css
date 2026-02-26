@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #000046, red);
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* 2. Le conteneur principal */
+#corps {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    min-height: 200px;
+}
+
+/* 3. L'input et le bouton */
+input {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    width: 70%;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #4A90E2;
+    /* Bleu moderne au clic */
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #357ABD;
+}
+
+/* 4. La liste des tâches (DOM et API) */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 0.5s ease;
+    /* Petit effet d'apparition */
+}
+
+/* Bouton supprimer (le X) */
+li button {
+    background-color: #ff5c5c;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
